@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "title": "Клиническая терминология",
+    "description": "Клинические термины, терминоэлементы греко-латинского происхождения, патологические процессы и состояния.",
+    "questionCount": 72,
+    "totalPoints": 72,
+    "supportedTypes": [
+      "single_choice"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Анатомические термины",
+    "description": "Анатомическая номенклатура, органы, кости, мышцы, перевод терминов, выявление лишних слов и составление словосочетаний.",
+    "questionCount": 32,
+    "totalPoints": 39,
+    "supportedTypes": [
+      "short_answer",
+      "matching",
+      "word_order",
+      "single_choice",
+      "multiple_choice"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Фармацевтическая лексика",
+    "description": "Лекарственные формы, лекарственные растения, частотные отрезки, тривиальные наименования препаратов и формулировки.",
+    "questionCount": 53,
+    "totalPoints": 54,
+    "supportedTypes": [
+      "short_answer",
+      "single_choice"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Структура рецепта и требования к оформлению записи",
+    "description": "Латинская часть рецепта, падежное управление, грамматика выписывания доз и лекарственных форм.",
+    "questionCount": 15,
+    "totalPoints": 15,
+    "supportedTypes": [
+      "single_choice"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Грамматика",
+    "description": "Склонения существительных и прилагательных, согласованное и несогласованное определение, глагольные формы рецепта.",
+    "questionCount": 14,
+    "totalPoints": 14,
+    "supportedTypes": [
+      "single_choice"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Фонетика. Правила чтения. Ударение.",
+    "description": "Чтение гласных, согласных и дифтонгов, правила долготы и краткости слогов, постановка ударения.",
+    "questionCount": 11,
+    "totalPoints": 12,
+    "supportedTypes": [
+      "short_answer",
+      "matching",
+      "multiple_choice",
+      "word_order"
+    ]
+  }
+]

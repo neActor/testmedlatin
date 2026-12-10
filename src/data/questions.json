@@ -1,0 +1,7480 @@
+[
+  {
+    "id": "b1_q01",
+    "sourceNumber": "1",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Отсутствие дыхания",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "hypoglycaemia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "exrasystolia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "apnoё"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "antidotum"
+      }
+    ],
+    "correctAnswer": "apnoё",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q02",
+    "sourceNumber": "2",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Обильное выделение мочи",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "polyuria"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "anuria"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "melanoma"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "pandemia"
+      }
+    ],
+    "correctAnswer": "polyuria",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q03",
+    "sourceNumber": "3",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Увеличение органа",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "hypertrophia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "dystrophia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "lymphopenia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "arthritis"
+      }
+    ],
+    "correctAnswer": "hypertrophia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q04",
+    "sourceNumber": "4",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Белокровие",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "mesocardia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "leukaemia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "apnoё"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "macrocephalia"
+      }
+    ],
+    "correctAnswer": "leukaemia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q05",
+    "sourceNumber": "5",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Воспаление слизистой оболочки полости рта",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "ummunologia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "phytotherapia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "cardiographia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "stomatitis"
+      }
+    ],
+    "correctAnswer": "stomatitis",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q06",
+    "sourceNumber": "6",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Восстановление сведений о жизни и болезни путем опроса пациента",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "prognosis"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "anamnesis"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "sclerosis"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "stenosis"
+      }
+    ],
+    "correctAnswer": "anamnesis",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q07",
+    "sourceNumber": "7",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Острое нарушение мозгового кровообращения",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "insultus"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "reanimatio"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "transplantatio"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "resection"
+      }
+    ],
+    "correctAnswer": "insultus",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q08",
+    "sourceNumber": "8",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Совокупность признаков болезни",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "symptomum"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "syndromum"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "epilepsia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "emphysema"
+      }
+    ],
+    "correctAnswer": "syndromum",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q09",
+    "sourceNumber": "9",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Кровь в моче",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "haematuria"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "thermographia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "impotentia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "lethargia"
+      }
+    ],
+    "correctAnswer": "haematuria",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q10",
+    "sourceNumber": "10",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Красящее вещество крови",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "haematologia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "anaemia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "neuralgia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "haemoglobinum"
+      }
+    ],
+    "correctAnswer": "haemoglobinum",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q11",
+    "sourceNumber": "11",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Расстройство глотания",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "dysphagia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "lymрhopenia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "allergia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "tonsillectomia"
+      },
+      {
+        "id": "opt_5",
+        "label": "e)",
+        "text": "hydrophobia"
+      }
+    ],
+    "correctAnswer": "dysphagia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q12",
+    "sourceNumber": "12",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Пигментная опухоль",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "pandemia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "sclerodermia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "orthopedia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "melanoma"
+      }
+    ],
+    "correctAnswer": "melanoma",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q13",
+    "sourceNumber": "13",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Пониженное образование желчи",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "hypocholia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "hypophysis"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "hypoplasia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "hypotensio"
+      }
+    ],
+    "correctAnswer": "hypocholia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q14",
+    "sourceNumber": "14",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Скопление воздуха или газов в полости плевры",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "dyspnoё"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "dysuria"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "diarrhoea"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "pneumothorax"
+      }
+    ],
+    "correctAnswer": "pneumothorax",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q15",
+    "sourceNumber": "15",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Скопление крови в плевральной полости",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "haemothorax"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "distrophia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "reanimatio"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "extrasystolia"
+      }
+    ],
+    "correctAnswer": "haemothorax",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q16",
+    "sourceNumber": "16",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Патологическое расширение бронхов",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "thermographia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "microscopia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "bronchoectasia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "endocarditis"
+      }
+    ],
+    "correctAnswer": "bronchoectasia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q17",
+    "sourceNumber": "17",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Воспаление яичка",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "orchitis"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "dysuria"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "hypotonia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "leukaemia"
+      }
+    ],
+    "correctAnswer": "orchitis",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q18",
+    "sourceNumber": "18",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Образование искусственного заднего прохода",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "proctorrhagia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "proctorrhoea"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "proctoplastica"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "proctitis"
+      }
+    ],
+    "correctAnswer": "proctoplastica",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q19",
+    "sourceNumber": "19",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Неподвижность суставов позвоночника",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "phagocytus"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "spondylosis"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "orthopedia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "anaemia"
+      }
+    ],
+    "correctAnswer": "spondylosis",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q20",
+    "sourceNumber": "20",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Жизненная сила",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "vitalita"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "microcephalia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "reanimatio"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "transfusio"
+      }
+    ],
+    "correctAnswer": "vitalita",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q21",
+    "sourceNumber": "21",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Головокружение на почве болезни сердца",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "cardiaca"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "organica"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "proctitis"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "orchitis"
+      }
+    ],
+    "correctAnswer": "cardiaca",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q22",
+    "sourceNumber": "22",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Жаропонижающие (средства)",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "antiseptica"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "diuretica"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "antipyretica"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "laxantia"
+      }
+    ],
+    "correctAnswer": "antipyretica",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q23",
+    "sourceNumber": "23",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Боль в грудной железе",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "mastopathia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "mastotomia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "mammalgia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "mania"
+      }
+    ],
+    "correctAnswer": "mammalgia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q24",
+    "sourceNumber": "24",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Осмотр полости мочевого пузыря зеркалом",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "cystoscopia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "bronchographia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "plastica"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "myopathia"
+      }
+    ],
+    "correctAnswer": "cystoscopia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q25",
+    "sourceNumber": "25",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «содержание глюкозы в крови»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "bradycardia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "asthenia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "glycaemia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "pandemia"
+      }
+    ],
+    "correctAnswer": "glycaemia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q26",
+    "sourceNumber": "26",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «рассечение стенки влагалища»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "haematuria"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "myopathia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "colpotomia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "melanuria"
+      }
+    ],
+    "correctAnswer": "colpotomia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q27",
+    "sourceNumber": "27",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «воспаление грудной плевры»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "bronchitis"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "pleuritis"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "dystrophia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "bradycardia"
+      }
+    ],
+    "correctAnswer": "pleuritis",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q28_1",
+    "sourceNumber": "28 (№1)",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «получение рентгеновского изображения определенного слоя»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "haematologia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "oncologia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "tomographia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "craniometria"
+      }
+    ],
+    "correctAnswer": "tomographia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q28_2",
+    "sourceNumber": "28 (№2)",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «оперативное удаление миндалины»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "tonsillectomia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "lymphopenia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "haemophilia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "hydrophobia"
+      }
+    ],
+    "correctAnswer": "tonsillectomia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q29",
+    "sourceNumber": "29",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «нарушение питания»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "atrophia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "dystrophia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "hypertrophia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "lymphopenia"
+      }
+    ],
+    "correctAnswer": "dystrophia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q30",
+    "sourceNumber": "30",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «исследование грудной полости эндоскопом»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "urologia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "thoracoscopia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "neuralgia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "rectoscopia"
+      }
+    ],
+    "correctAnswer": "thoracoscopia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q31",
+    "sourceNumber": "31",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «измерение грудной клетки»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "rectoscopia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "dysphoё"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "thoracometria"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "dysuria"
+      }
+    ],
+    "correctAnswer": "thoracometria",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q32",
+    "sourceNumber": "32",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «склонность к судорогам»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "phagocytus"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "haemophilia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "hydrophobia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "spasmophilia"
+      }
+    ],
+    "correctAnswer": "spasmophilia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q33",
+    "sourceNumber": "33",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «рассечение желудка»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "gastrotomia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "neurastenia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "hypoplasia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "hydrophobia"
+      }
+    ],
+    "correctAnswer": "gastrotomia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q34",
+    "sourceNumber": "34",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «восстановление жизнедеятельности»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "reanimatio"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "vaccinatio"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "anaesthesia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "apathia"
+      }
+    ],
+    "correctAnswer": "reanimatio",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q35",
+    "sourceNumber": "35",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «одышка»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "endocardium"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "epidermis"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "dyspnoё"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "hypotonia"
+      }
+    ],
+    "correctAnswer": "dyspnoё",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q36",
+    "sourceNumber": "36",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «отсутствие питания»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "atrophia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "dystrophia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "hypertrophia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "haemorrhagia"
+      }
+    ],
+    "correctAnswer": "atrophia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q37",
+    "sourceNumber": "37",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «наука о крови»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "haemotologia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "oncologia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "apathia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "urologia"
+      }
+    ],
+    "correctAnswer": "haemotologia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q38",
+    "sourceNumber": "38",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «измерение черепа»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "rectoscopia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "diuretica"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "craniometria"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "tomographia"
+      }
+    ],
+    "correctAnswer": "craniometria",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q39",
+    "sourceNumber": "39",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «нарушение пищеварения»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "dyspepsia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "anuria"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "desinfectio"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "transfusio"
+      }
+    ],
+    "correctAnswer": "dyspepsia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q40",
+    "sourceNumber": "40",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «воспаление суставов»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "pleuritis"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "pericarditis"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "meningitis"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "arthritis"
+      }
+    ],
+    "correctAnswer": "arthritis",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q41",
+    "sourceNumber": "41",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «Злокачественная опухоль»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "sarcoma"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "lipoma"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "adenoma"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "fibroma"
+      }
+    ],
+    "correctAnswer": "sarcoma",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q42",
+    "sourceNumber": "42",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «замедленное сердцебиение»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "bradycardia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "bronchitis"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "glykaemia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "pandemia"
+      }
+    ],
+    "correctAnswer": "bradycardia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q43",
+    "sourceNumber": "43",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «разрыв сердца»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "cardiorrhexis"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "thermographia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "myopathia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "extrasystolia"
+      }
+    ],
+    "correctAnswer": "cardiorrhexis",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q44",
+    "sourceNumber": "44",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «судорога века»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "bradycardia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "blepharospasmus"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "haematuria"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "colospasmus"
+      }
+    ],
+    "correctAnswer": "blepharospasmus",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q45",
+    "sourceNumber": "45",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «рассечение спинного мозга»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "myelotomia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "myelographia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "myelofibrosis"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "myocarditis"
+      }
+    ],
+    "correctAnswer": "myelotomia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q46",
+    "sourceNumber": "46",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Определите слово, обозначающее «вскрытие просвета пищевода»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "odontoma"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "oesophagotomia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "ophthalmologia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "plastica"
+      }
+    ],
+    "correctAnswer": "oesophagotomia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q47",
+    "sourceNumber": "47",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Укажите терминоэлемент со значением «расширение»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "-ectasia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "-ectomia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "-penia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "-megalia"
+      }
+    ],
+    "correctAnswer": "-ectasia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q48",
+    "sourceNumber": "48",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Укажите терминоэлемент со значением «выделение»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "-poёsis"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "-secretio"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "-rrhoea"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "-sialia"
+      }
+    ],
+    "correctAnswer": "-secretio",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q49",
+    "sourceNumber": "49",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Укажите термин со значением «кровотечение из носа»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Rhinorrhaphia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Rhinorrhagia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Rhinoplastica"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Rhinoscopia"
+      }
+    ],
+    "correctAnswer": "Rhinorrhagia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q50",
+    "sourceNumber": "50",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Укажите терминоэлемент со значением «мышца»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Myo-"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Masto-"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Myelo-"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Metro-"
+      }
+    ],
+    "correctAnswer": "Myo-",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q51",
+    "sourceNumber": "51",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Дополните термин со значением «пластическая операция на кости» __________plastica:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Ophthalmo"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Rhino"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Odonto"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Osteo"
+      }
+    ],
+    "correctAnswer": "Osteo",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q52",
+    "sourceNumber": "52",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Дополните термин со значением «воспаление желчного пузыря» ________itis:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Cholecyst"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Dermat"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Phleb"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Neur"
+      }
+    ],
+    "correctAnswer": "Cholecyst",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q53",
+    "sourceNumber": "53",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Укажите терминоэлемент со значением «вена»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Phlebo-"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Neuro-"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Arthro-"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Angio-"
+      }
+    ],
+    "correctAnswer": "Phlebo-",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q54",
+    "sourceNumber": "54",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Дополните термин со значением «нарушение нормальной флоры кишечника» _________bacteriosis:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Dys"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Anti"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "A"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Syn"
+      }
+    ],
+    "correctAnswer": "Dys",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q55",
+    "sourceNumber": "55",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Укажите перевод термина «haematuria»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Наличие сахара в моче"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Наличие крови в моче"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Наличие жира в моче"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Наличие мочи в крови"
+      }
+    ],
+    "correctAnswer": "Наличие крови в моче",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q56",
+    "sourceNumber": "56",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Укажите перевод термина «nephroptosis»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Опущение матки"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Опущение печени"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Опущение почки"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Опущение яичника"
+      }
+    ],
+    "correctAnswer": "Опущение почки",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q57",
+    "sourceNumber": "57",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Найдите термин со значением «боль»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "cardialgia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "arthrodesis"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "chondroma"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "cardiopathia"
+      }
+    ],
+    "correctAnswer": "cardialgia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q58",
+    "sourceNumber": "58",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Найдите перевод термина со значением «удаление органа»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "nephrectomia"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "gastrectasia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "cystoscopia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "enterostomia"
+      }
+    ],
+    "correctAnswer": "nephrectomia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q59",
+    "sourceNumber": "59",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Укажите термин со значением «Воспаление десны»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "stomatitis"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "gingivitis"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "glossitis"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "sinusitis"
+      }
+    ],
+    "correctAnswer": "gingivitis",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q60",
+    "sourceNumber": "60",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Укажите термин со значением «Воспаление брюшины»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "periostitis"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "peritonitis"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "pancreatitis"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "appendicitis"
+      }
+    ],
+    "correctAnswer": "peritonitis",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q61",
+    "sourceNumber": "61",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Укажите перевод термина “lipoma”:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Доброкачественная опухоль из жировой ткани"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Раковая опухоль"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Мышечная опухоль"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Наличие жира в крови"
+      }
+    ],
+    "correctAnswer": "Доброкачественная опухоль из жировой ткани",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q62",
+    "sourceNumber": "62",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Укажите перевод термина «удаление желудка»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Gastritis"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Gastrotomia"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Gastrostomia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Gastrectomia"
+      }
+    ],
+    "correctAnswer": "Gastrectomia",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q63_1",
+    "sourceNumber": "63 (№1)",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Укажите перевод термина “thrombophilia”:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Тромбоцит"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Избыток тромбоцитов в крови"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Воспаление вен с образованием тромба"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Склонность к образованию тромбов"
+      }
+    ],
+    "correctAnswer": "Склонность к образованию тромбов",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q63_2",
+    "sourceNumber": "63 (№2)",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Укажите перевод термина «Сужение гортани»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Laryngostenosis"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Pharyngostenosis"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Laryngectasia"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Bronchostenosis"
+      }
+    ],
+    "correctAnswer": "Laryngostenosis",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q64",
+    "sourceNumber": "64",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Укажите значение частотного отрезка «thyr»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "сера"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "вода, водород"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "влияющие на щитовидную железу"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "жаропонижающие"
+      }
+    ],
+    "correctAnswer": "влияющие на щитовидную железу",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q65",
+    "sourceNumber": "65",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Укажите значение частотного отрезка «nephr»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "для лечения почек"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "для лечения сосудов"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "для лечения печени"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "для лечения сердца"
+      }
+    ],
+    "correctAnswer": "для лечения почек",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q66",
+    "sourceNumber": "66",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Укажите перевод термина «angiorrhexis»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "разрыв вены"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "разрыв сосуда"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "кровотечение сосуда"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "кровотечение сердца"
+      }
+    ],
+    "correctAnswer": "разрыв сосуда",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q67",
+    "sourceNumber": "67",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Обращая внимание на частотный отрезок, определите, на что будет действовать препарат, выписанный в рецепте:\nRecipe: Tabulettas “Cofalginum” numero 10\nDa. Signa.",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "для устранения умеренно выраженного болевого синдрома"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "для устранения умеренно выраженного мочевого синдрома"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "для устранения умеренно выраженного отечного синдрома"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "для устранения умеренно выраженного синдрома артериальной гипертензии"
+      }
+    ],
+    "correctAnswer": "для устранения умеренно выраженного болевого синдрома",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q68",
+    "sourceNumber": "68",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "К сосудистым препаратам относится лекарственное средство:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Aethazolum"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Hydrolysinum"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Angiovitalum"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Dipheninum"
+      }
+    ],
+    "correctAnswer": "Angiovitalum",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q69",
+    "sourceNumber": "69",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "К желчегонным препаратам относится лекарственное средство",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Quadevitum"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Enteroseptolum"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Allocholum"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Chlorophthalmum"
+      }
+    ],
+    "correctAnswer": "Allocholum",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b1_q70",
+    "sourceNumber": "70",
+    "blockId": 1,
+    "blockName": "Клиническая терминология",
+    "type": "single_choice",
+    "questionText": "Что обозначает суффикс \"-itis\"",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "воспалительный процесс"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "названия опухолей"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "хронические, дегенеративные процессы"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "патологическое смещение органа"
+      }
+    ],
+    "correctAnswer": "воспалительный процесс",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q01",
+    "sourceNumber": "1",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Укажите верный перевод термина «Внутренняя оболочка сердца»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "epicardium"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "endocardium"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "myocardium"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "pericardium"
+      }
+    ],
+    "correctAnswer": "endocardium",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q02",
+    "sourceNumber": "2",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Слово \"humerus, i, m\" переводится как:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "плечо"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "плечевая кость"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "плечевой сустав"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "предплечье"
+      }
+    ],
+    "correctAnswer": "плечевая кость",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q03",
+    "sourceNumber": "3",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Слово \"habitus, us, m\" переводится как:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "обитание"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "телосложение"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "тело"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "туловище"
+      }
+    ],
+    "correctAnswer": "телосложение",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q04",
+    "sourceNumber": "4",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Слово \"epicardium, i, n\" переводится как:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "околосердечная сумка"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "мышца сердца"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "внутренняя оболочка сердца"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "серозная оболочка, покрывающая снаружи миокард"
+      }
+    ],
+    "correctAnswer": "серозная оболочка, покрывающая снаружи миокард",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q05",
+    "sourceNumber": "5",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Слово \"corpus, oris, n\" переводится как:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "туловище"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "грудная клетка"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "тело"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "таз"
+      }
+    ],
+    "correctAnswer": "тело",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q06",
+    "sourceNumber": "6",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Выберите правильный перевод слова «labium, i, n»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "губа"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "нос"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "глаз"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "лоб"
+      }
+    ],
+    "correctAnswer": "губа",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q07",
+    "sourceNumber": "7",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Слово \"decubitus, us, m\" переводится как:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "кишка"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "колено"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "пролежень"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "колено"
+      }
+    ],
+    "correctAnswer": "пролежень",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q08",
+    "sourceNumber": "8",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Выберите правильный перевод слова «plexus, us, m»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "плевра"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "сплетение"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "ткань"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "проток"
+      }
+    ],
+    "correctAnswer": "сплетение",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q09",
+    "sourceNumber": "9",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Слово \"lien, lienis, m\" переводится как:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "печень"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "почка"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "желудок"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "селезенка"
+      }
+    ],
+    "correctAnswer": "селезенка",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q10",
+    "sourceNumber": "10",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Выберите правильный перевод слова «endocardium, i, n»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "серозная оболочка, покрывающая снаружи миокард"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "внутренняя оболочка сердца"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "околосердечная сумка"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "мышца сердца"
+      }
+    ],
+    "correctAnswer": "внутренняя оболочка сердца",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q11",
+    "sourceNumber": "11",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Выберите правильный перевод слова «duodenum, i, n»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "кишка"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "тощая кишка"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "двенадцатиперстная кишка"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "подвздошная кишка"
+      }
+    ],
+    "correctAnswer": "двенадцатиперстная кишка",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q12",
+    "sourceNumber": "12",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Выберите латинский вариант слова «нижняя челюсть»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "maxilla"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "fractura"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "manus"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "mandibula"
+      }
+    ],
+    "correctAnswer": "mandibula",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q13",
+    "sourceNumber": "13",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Выберите латинский вариант слова «мочеточник»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "urethra"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "urina"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "ureter"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "urinarius"
+      }
+    ],
+    "correctAnswer": "ureter",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q14",
+    "sourceNumber": "14",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Выберите правильный перевод слова «tibia, ae, f»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "большеберцовая кость"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "малоберцовая кость"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "плечевая кость"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "перелом"
+      }
+    ],
+    "correctAnswer": "большеберцовая кость",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q15",
+    "sourceNumber": "15",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Выберите правильный перевод слова «rectum, i, n»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "кишка"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "тощая кишка"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "прямая кишка"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "подвздошная кишка"
+      }
+    ],
+    "correctAnswer": "прямая кишка",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q16",
+    "sourceNumber": "16",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Выберите правильный перевод слова «medulla, ae, f»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "мозговая оболочка"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "большой головной мозг"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "мозжечок"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "мозговое вещество"
+      }
+    ],
+    "correctAnswer": "мозговое вещество",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q17",
+    "sourceNumber": "17",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Какое латинское существительное соответствует значению “язык”:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "а.",
+        "text": "Glandula"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Medulla"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Lingua"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Gingiva"
+      }
+    ],
+    "correctAnswer": "Lingua",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q18",
+    "sourceNumber": "18",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Какое латинское существительное соответствует значению “верхняя челюсть”:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Mandibula"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Glandula"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Cellula"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Maxilla"
+      }
+    ],
+    "correctAnswer": "Maxilla",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q19",
+    "sourceNumber": "19",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Какое латинское существительное соответствует значению “нижняя челюсть”:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Maxilla"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Lingua"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Mandibula"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Glandula"
+      }
+    ],
+    "correctAnswer": "Mandibula",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q20",
+    "sourceNumber": "20",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Какое латинское существительное соответствует значению “плечо”:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Articulatio"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Brachium"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Manus"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Atrium"
+      }
+    ],
+    "correctAnswer": "Brachium",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q21",
+    "sourceNumber": "21",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "single_choice",
+    "questionText": "Какое латинское существительное соответствует значению “палец”:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Manus"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Corpus"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Pelvis"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Digitus"
+      }
+    ],
+    "correctAnswer": "Digitus",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q22",
+    "sourceNumber": "22",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "short_answer",
+    "questionText": "Найдите лишнее по значению слово и впишите его в строку: brachium, truncus, digitus, carpus, manus",
+    "options": [],
+    "correctAnswer": "truncus",
+    "points": 2,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q23",
+    "sourceNumber": "23",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "short_answer",
+    "questionText": "Найдите лишнее по значению слово и впишите его в строку: lien, pectus, ren, cor, pulmo",
+    "options": [],
+    "correctAnswer": "pectus",
+    "points": 2,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q24",
+    "sourceNumber": "24",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "multiple_choice",
+    "questionText": "Назовите 5 признаков воспаления, выбрав из предложенных вариантов:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Tumor — отёк"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Rubor — краснота"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Calor — повышение температуры"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Dolor — боль"
+      },
+      {
+        "id": "opt_5",
+        "label": "e)",
+        "text": "Functio laesa — нарушение функции"
+      },
+      {
+        "id": "opt_6",
+        "label": "f)",
+        "text": "Tremor — дрожание"
+      },
+      {
+        "id": "opt_7",
+        "label": "g)",
+        "text": "Spasmus — судорога"
+      },
+      {
+        "id": "opt_8",
+        "label": "h)",
+        "text": "Stupor — оцепенение"
+      }
+    ],
+    "correctAnswer": [
+      "Tumor — отёк",
+      "Rubor — краснота",
+      "Calor — повышение температуры",
+      "Dolor — боль",
+      "Functio laesa — нарушение функции"
+    ],
+    "points": 2,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q25",
+    "sourceNumber": "25",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "word_order",
+    "questionText": "Установите правильную последовательность слов, чтобы получились выражения: щитовидная железа, толстая кишка, мочевой пузырь",
+    "options": [
+      {
+        "id": "word_1",
+        "text": "intestinum"
+      },
+      {
+        "id": "word_2",
+        "text": "urinaria"
+      },
+      {
+        "id": "word_3",
+        "text": "glandula"
+      },
+      {
+        "id": "word_4",
+        "text": "crassum"
+      },
+      {
+        "id": "word_5",
+        "text": "thyroidea"
+      },
+      {
+        "id": "word_6",
+        "text": "vesica"
+      }
+    ],
+    "correctAnswer": [
+      "glandula",
+      "thyroidea",
+      "intestinum",
+      "crassum",
+      "vesica",
+      "urinaria"
+    ],
+    "points": 2,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q26",
+    "sourceNumber": "26",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "word_order",
+    "questionText": "Установите правильную последовательность слов, чтобы получилось выражение «ПЕРЕЛОМ ГОЛОВКИ РЕБРА»:",
+    "options": [
+      {
+        "id": "word_1",
+        "text": "costae"
+      },
+      {
+        "id": "word_2",
+        "text": "fractura"
+      },
+      {
+        "id": "word_3",
+        "text": "capitis"
+      }
+    ],
+    "correctAnswer": [
+      "fractura",
+      "capitis",
+      "costae"
+    ],
+    "points": 2,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q27",
+    "sourceNumber": "27 (Графическое 1)",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "short_answer",
+    "questionText": "Укажите на латинском языке название части скелета, изображённой на рисунке (нижняя челюсть):",
+    "options": [],
+    "correctAnswer": "mandibula",
+    "acceptableAnswers": [
+      "mandibula",
+      "Mandibula",
+      "MANDIBULA"
+    ],
+    "points": 1,
+    "image": "/images/anatomy/exam_mandibula.png",
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q28",
+    "sourceNumber": "28 (Графическое 1)",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "short_answer",
+    "questionText": "Укажите на латинском языке название кости скелета, изображённой на рисунке (плечевая кость):",
+    "options": [],
+    "correctAnswer": "humerus",
+    "acceptableAnswers": [
+      "humerus",
+      "Humerus",
+      "HUMERUS"
+    ],
+    "points": 1,
+    "image": "/images/anatomy/exam_humerus.png",
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q29",
+    "sourceNumber": "29 (Графическое 1)",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "short_answer",
+    "questionText": "Укажите на латинском языке название части скелета, изображённой на рисунке (глазница):",
+    "options": [],
+    "correctAnswer": "orbita",
+    "acceptableAnswers": [
+      "orbita",
+      "Orbita",
+      "ORBITA"
+    ],
+    "points": 1,
+    "image": "/images/anatomy/exam_orbita.png",
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q30",
+    "sourceNumber": "30 (Графическое 2)",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "matching",
+    "questionText": "Соотнесите изображение органа/анатомической структуры с его латинским наименованием:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "1)",
+        "text": "Анатомическая структура 1 — Patella"
+      },
+      {
+        "id": "opt_2",
+        "label": "2)",
+        "text": "Анатомическая структура 2 — Sternum"
+      },
+      {
+        "id": "opt_3",
+        "label": "3)",
+        "text": "Анатомическая структура 3 — Lien"
+      }
+    ],
+    "matchingPairs": {
+      "left": [
+        {
+          "id": "1",
+          "text": "Анатомическая структура 1",
+          "image": "/images/anatomy/exam_patella.png"
+        },
+        {
+          "id": "2",
+          "text": "Анатомическая структура 2",
+          "image": "/images/anatomy/exam_sternum.png"
+        },
+        {
+          "id": "3",
+          "text": "Анатомическая структура 3",
+          "image": "/images/anatomy/exam_lien.png"
+        }
+      ],
+      "right": [
+        {
+          "id": "a",
+          "text": "Patella"
+        },
+        {
+          "id": "b",
+          "text": "Sternum"
+        },
+        {
+          "id": "c",
+          "text": "Lien"
+        }
+      ]
+    },
+    "correctAnswer": {
+      "1": "a",
+      "2": "b",
+      "3": "c"
+    },
+    "points": 2,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q31",
+    "sourceNumber": "31 (Стр. 12)",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "word_order",
+    "questionText": "Установите правильную последовательность слов, чтобы получилось «ДЛИННАЯ ГОЛОВКА ДВУГЛАВОЙ МЫШЦЫ ПЛЕЧА»:",
+    "options": [
+      {
+        "id": "word_1",
+        "text": "musculi"
+      },
+      {
+        "id": "word_2",
+        "text": "brachii"
+      },
+      {
+        "id": "word_3",
+        "text": "Caput"
+      },
+      {
+        "id": "word_4",
+        "text": "longum"
+      },
+      {
+        "id": "word_5",
+        "text": "bicipitis"
+      }
+    ],
+    "correctAnswer": [
+      "Caput",
+      "longum",
+      "musculi",
+      "bicipitis",
+      "brachii"
+    ],
+    "points": 2,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b2_q32",
+    "sourceNumber": "32 (Графическое: Селезёнка)",
+    "blockId": 2,
+    "blockName": "Анатомические термины",
+    "type": "short_answer",
+    "questionText": "Вписать на латинском языке название анатомической структуры / органа, изображённого на рисунке:",
+    "options": [],
+    "correctAnswer": "lien",
+    "acceptableAnswers": [
+      "lien",
+      "Lien",
+      "LIEN",
+      "селезенка",
+      "Селезенка",
+      "селезёнка",
+      "Селезёнка"
+    ],
+    "points": 1,
+    "image": "/images/anatomy/exam_lien.png",
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q01",
+    "sourceNumber": "1",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "short_answer",
+    "questionText": "Найдите лишнее по значению слово и впишите его в строку: tinctura, infusum, solutio, suppositorium, decoctum",
+    "options": [],
+    "correctAnswer": "suppositorium",
+    "points": 2,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q02",
+    "sourceNumber": "2",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Подберите к латинскому слову «Crataegus» соответствующий  перевод:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "отвар"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "боярышник"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "сердечная мышца"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "пищевод"
+      }
+    ],
+    "correctAnswer": "боярышник",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q03",
+    "sourceNumber": "3",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Подберите к латинскому слову «Millefolium» соответствующий  перевод:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "тысячелистник"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "кишечник"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "брюшина"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "корневище"
+      }
+    ],
+    "correctAnswer": "тысячелистник",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q04",
+    "sourceNumber": "4",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите верное соответствие латинского слова и перевода:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Flos - листья"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Althaea - цветок"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Plantago - подорожник"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Rhizoma – крапива"
+      }
+    ],
+    "correctAnswer": "Plantago - подорожник",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q05",
+    "sourceNumber": "5",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите термин, который переводится как «пусть будет выдано»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Date"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Da"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Dentur"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Detur"
+      }
+    ],
+    "correctAnswer": "Detur",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q06",
+    "sourceNumber": "6",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите термин, который переводится как «смешай»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Misce"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Miscere"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Misceatur"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Misceantur"
+      }
+    ],
+    "correctAnswer": "Misce",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q07",
+    "sourceNumber": "7",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите термин, который переводится как «Возьми»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Recipe"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Solve"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Da"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Sterilisa"
+      }
+    ],
+    "correctAnswer": "Recipe",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q08",
+    "sourceNumber": "8",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите предлог, который переводится как «поровну»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "ad"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "cum"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "ana"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "in"
+      }
+    ],
+    "correctAnswer": "ana",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q09",
+    "sourceNumber": "9",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Выберите правильный перевод слова «Millefolium, i, n»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "горечавка"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "тысячелистник"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "крушина"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "полынь горькая"
+      }
+    ],
+    "correctAnswer": "тысячелистник",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q10",
+    "sourceNumber": "10",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Определите правильно составленный термин «в желатиновых капсулах»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "in capsula gelatinosa"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "in capsulis gelatinosis"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "in capsulas gelatinosas"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "capsulae gelatinosae"
+      }
+    ],
+    "correctAnswer": "in capsulis gelatinosis",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q11",
+    "sourceNumber": "11",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите правильную форму для употребления в рецепте слова \"листьев\":",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "folium"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "folii"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "foliorum"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "foliarum"
+      }
+    ],
+    "correctAnswer": "foliorum",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q12",
+    "sourceNumber": "12",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите правильную форму для употребления в рецепте слова \"раствора\":",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "solutionis"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "solutio"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "solutiorum"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "solutionae"
+      }
+    ],
+    "correctAnswer": "solutionis",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q13",
+    "sourceNumber": "13",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Выберите правильный перевод части рецепта: Misce, fiat unguentum.",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Смешай, чтобы получилась мазь."
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Смешай, пусть получится мазь."
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Смешайте, пусть образуется жидкая мазь."
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Смешай, чтобы получилась жидкая мазь."
+      }
+    ],
+    "correctAnswer": "Смешай, пусть получится мазь.",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q14",
+    "sourceNumber": "14",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Выберите правильный перевод слова «Hypericum, i, n»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "малина"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "ноготки"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "фенхель"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "зверобой"
+      }
+    ],
+    "correctAnswer": "зверобой",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q15",
+    "sourceNumber": "15",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите правильную форму для употребления в рецепте слова \"порошка\":",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "pulvis"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "pulvae"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "pulveris"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "pulverum"
+      }
+    ],
+    "correctAnswer": "pulveris",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q16",
+    "sourceNumber": "16",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите правильную форму для употребления в рецепте слова \"отвара\":",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "decocti"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "decoctum"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "decoctorum"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "decoctae"
+      }
+    ],
+    "correctAnswer": "decocti",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q17",
+    "sourceNumber": "17",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите правильную форму для употребления в рецепте слова \"настоя\":",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "tinctura"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "infusi"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "tincturae"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "infusum"
+      }
+    ],
+    "correctAnswer": "infusi",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q18",
+    "sourceNumber": "18",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите правильную форму для употребления в рецепте слова \"цветков\":",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "flores"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "floris"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "flos"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "florum"
+      }
+    ],
+    "correctAnswer": "florum",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q19",
+    "sourceNumber": "19",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите правильную форму для употребления в рецепте слова \"свечи\":",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "suppositorium"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "suppositoria"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "suppositorii"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "suppositoriorum"
+      }
+    ],
+    "correctAnswer": "suppositoria",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q20",
+    "sourceNumber": "20",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Выберите правильный перевод слова «Oxycoccus, i, m»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "клюква"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "брусника"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "черника"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "малина"
+      }
+    ],
+    "correctAnswer": "клюква",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q21",
+    "sourceNumber": "21",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Выберите русский вариант слова «Urtica, ae, f»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "крушина"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "береза"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "рис"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "крапива"
+      }
+    ],
+    "correctAnswer": "крапива",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q22",
+    "sourceNumber": "22",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Выберите русский вариант слова «Gentiana, ae, f»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "крушина"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "ольха"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "горечавка"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "ноготки"
+      }
+    ],
+    "correctAnswer": "горечавка",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q23",
+    "sourceNumber": "23",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Выберите правильную дозировку: 0,005",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "0,005 децимиллиграммов"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "0,005 миллиграммов"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "0,005 сантиграммов"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "0,005 граммов"
+      }
+    ],
+    "correctAnswer": "0,005 миллиграммов",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q24",
+    "sourceNumber": "24",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Выберите правильную дозировку: 0,0005",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "0,0005 децимиллиграммов"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "0,0005 миллиграммов"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "0,0005 сантиграммов"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "0,0005 граммов"
+      }
+    ],
+    "correctAnswer": "0,0005 децимиллиграммов",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q25",
+    "sourceNumber": "25",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "«Выдай такие дозы» переводится как:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Da tales doses"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Da tales dosis"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Da talis dosis"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Da talis doses"
+      }
+    ],
+    "correctAnswer": "Da tales doses",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q26",
+    "sourceNumber": "26",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Подберите соответствующий  перевод: Pinus,i,f",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "черёмуха"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "рябина"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "сосна"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "подорожник"
+      }
+    ],
+    "correctAnswer": "сосна",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q27",
+    "sourceNumber": "27",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Подберите соответствующий  перевод: Alnus,i,f",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "можжевельник"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "рябина"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "ольха"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "липа"
+      }
+    ],
+    "correctAnswer": "ольха",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q28",
+    "sourceNumber": "28",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите верное соответствие:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Hypericum зверобой"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Frangula мать-и-мачеха"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Rheum горицвет"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Adonis крушина"
+      }
+    ],
+    "correctAnswer": "Hypericum зверобой",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q29",
+    "sourceNumber": "29",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Рецептурное выражение “Выдать” на латинский язык переводится:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Da."
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Datur."
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Detur."
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Dantur."
+      }
+    ],
+    "correctAnswer": "Detur.",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q30",
+    "sourceNumber": "30",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Рецептурное выражение “Простерилизовать!” на латинский язык переводится:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Steriliset"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Sterilisare"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Sterilisa!"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Sterilisetur!"
+      }
+    ],
+    "correctAnswer": "Sterilisetur!",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q31",
+    "sourceNumber": "31",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Рецептурное выражение “Смешай, пусть получится сбор” на латинский язык переводится:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Misceatur, fiant species."
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Misce, fiat species."
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Misce, fiant species."
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Misce, fiant specierum."
+      }
+    ],
+    "correctAnswer": "Misce, fiant species.",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q32",
+    "sourceNumber": "32",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Укажите правильный перевод  слова «пустырник»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Leonurus, i m"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Frangula, ae f"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Hypericum, i n"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Urtica, ae f"
+      }
+    ],
+    "correctAnswer": "Leonurus, i m",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q33",
+    "sourceNumber": "33",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Глагол «sterilisetur» в рецептах имеет значение:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "стерилизоваться"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "пусть будет простерилизовано"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "стерилизуй"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "стерилизуйте"
+      }
+    ],
+    "correctAnswer": "пусть будет простерилизовано",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q34",
+    "sourceNumber": "34",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Укажите значение лекарственной формы «linimentum, i n»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Мазь"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Жидкая мазь"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Паста"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Раствор"
+      }
+    ],
+    "correctAnswer": "Жидкая мазь",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q35",
+    "sourceNumber": "35",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Укажите перевод существительного «настой»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Tinctura, ae f"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Decoctum, i n"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Infusum, i n"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Solutio, onis f"
+      }
+    ],
+    "correctAnswer": "Infusum, i n",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q36",
+    "sourceNumber": "36",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "К названиям растений относится:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Dimedrolum"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Ichthyolum"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Millefolium"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Euphyllinum"
+      }
+    ],
+    "correctAnswer": "Millefolium",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q37",
+    "sourceNumber": "37",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Укажите перевод рецептурного выражения «Сколько потребуется»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "in vitro"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "pro dosi"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "quantum satis"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "pro cursu"
+      }
+    ],
+    "correctAnswer": "quantum satis",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q38",
+    "sourceNumber": "38",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Укажите перевод фармацевтического термина «скипидар»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "oleum Rusci"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "oleum Menthae"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "oleum Ricini"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "oleum Terebinthinae"
+      }
+    ],
+    "correctAnswer": "oleum Terebinthinae",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q39",
+    "sourceNumber": "39",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Определите значение частотного отрезка «cor» в лекарственном средстве «Coralginum»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "сердечное"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "обезболивающее"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "фенильная группа"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "жаропонижающее"
+      }
+    ],
+    "correctAnswer": "сердечное",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q40",
+    "sourceNumber": "40",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Определите значение частотного отрезка «pyr» в лекарственном средстве  «Pyrcophenum»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "желчегонные"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "обезболивающее"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "жаропонижающее"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "фенильная группа"
+      }
+    ],
+    "correctAnswer": "жаропонижающее",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q41",
+    "sourceNumber": "41",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите правильный перевод слова «Лимонник»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Schizandra, ae, f"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Sanguisorba, ae, f"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Sorbus, i, f"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Urtīca, ae f"
+      }
+    ],
+    "correctAnswer": "Schizandra, ae, f",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q42",
+    "sourceNumber": "42",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Врач надписывает вверху рецепта в случае срочного отпуска лекарств:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Cito!"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Repĕte!"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Date!"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Repĕte bis!"
+      }
+    ],
+    "correctAnswer": "Cito!",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q43",
+    "sourceNumber": "43",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите правильный перевод: Glycyrrhiza,ae,f",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "кровохлебка"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "солодка"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "хвойник"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "горечавка"
+      }
+    ],
+    "correctAnswer": "солодка",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q44",
+    "sourceNumber": "44",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите выражение «Персиковое масло»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "oleum Persicorum"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "massa pilularum"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "oleum Olivarum"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "aqua Amygdalarum"
+      }
+    ],
+    "correctAnswer": "oleum Persicorum",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q45",
+    "sourceNumber": "45",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите выражение – «настой листьев шалфея»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "tinctura Leonuri amara"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "infusum foliorum Salviae"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "decoctum foliorum Leonuri"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "emulsi olei Ricini"
+      }
+    ],
+    "correctAnswer": "infusum foliorum Salviae",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q46",
+    "sourceNumber": "46",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите выражение – «касторового масла»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "olei Helianthi"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "olei Persicorum"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "olei Olivarum"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "olei Ricini"
+      }
+    ],
+    "correctAnswer": "olei Ricini",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q47",
+    "sourceNumber": "47",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите правильное рецептурное выражение – «три капли»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "guttas III"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "guttam III"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "guttarum 3"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "guttas 3"
+      }
+    ],
+    "correctAnswer": "guttas III",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q48",
+    "sourceNumber": "48",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Определите сердечный препарат:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Dimedrolum"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Cordiaminum"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Nitroglycerinum"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Penicillinum"
+      }
+    ],
+    "correctAnswer": "Cordiaminum",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q49",
+    "sourceNumber": "49",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите обезболивающий препарат:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Pentalginum"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Solitio Lugoli"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Natrii chloridi"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Cordigitum"
+      }
+    ],
+    "correctAnswer": "Pentalginum",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q50",
+    "sourceNumber": "50",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Найдите прилагательное - кровоостанавливающий:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "antipyreticus"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "haemostaticus"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "hypotensivus"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "cardiacus"
+      }
+    ],
+    "correctAnswer": "haemostaticus",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q51",
+    "sourceNumber": "51",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Выберите «Спиртовый раствор салициловой кислоты» на латинском языке:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Solutionis acidi salicylici spirituosae"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Solutio acidi hydrochlorici duluta"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Solutionis acidi hydrochlorici dilutae"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Solutio acidi salicylici spirituosa"
+      }
+    ],
+    "correctAnswer": "Solutio acidi salicylici spirituosa",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q52",
+    "sourceNumber": "52",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "single_choice",
+    "questionText": "Вставьте пропущенное слово в выражении “pro …” (одноразовая доза):",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "die"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "dosi"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "me"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "uso"
+      },
+      {
+        "id": "opt_5",
+        "label": "e)",
+        "text": "se"
+      }
+    ],
+    "correctAnswer": "dosi",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b3_q53",
+    "sourceNumber": "53 (Стр. 12)",
+    "blockId": 3,
+    "blockName": "Фармацевтическая лексика",
+    "type": "short_answer",
+    "questionText": "Укажите правильный перевод словосочетания «капля миндальной воды» на латинский язык:",
+    "options": [],
+    "correctAnswer": "Gutta aquae amygdalae",
+    "acceptableAnswers": [
+      "Gutta aquae amygdalae",
+      "gutta aquae amygdalae",
+      "Gutta aquae Amygdalae"
+    ],
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b4_q01",
+    "sourceNumber": "1",
+    "blockId": 4,
+    "blockName": "Структура рецепта и требования к оформлению записи",
+    "type": "single_choice",
+    "questionText": "Выберите правильный перевод части рецепта: Dentur tales doses numero 12 in tabulettis obductis.",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Пусть будет выдана такая доза номером 12 в таблетках, покрытых оболочкой"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Пусть будут выданы такие дозы числом 12 в таблетках, покрытых оболочкой"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Пусть будут выданы такие дозы номером 12 в таблетке, покрытой оболочкой"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Выдай такие дозы числом 12 в таблетках, покрытых оболочкой"
+      }
+    ],
+    "correctAnswer": "Пусть будут выданы такие дозы числом 12 в таблетках, покрытых оболочкой",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b4_q02",
+    "sourceNumber": "2",
+    "blockId": 4,
+    "blockName": "Структура рецепта и требования к оформлению записи",
+    "type": "single_choice",
+    "questionText": "Выберите правильный перевод части рецепта: Recipe: Suppositoria cum Digitoxino 0,00015 numero 10",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Возьми: Свечи из Дигитоксина 0,00015 децимиллиграммов числом 10"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Возьми: Свечи с дигитохином 0,00015 сантимиллиграммов числом 10"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Выдай: Свечи с Дигитохином 0,00015 миллиграммов номером 10"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Возьми: Свечи с дигитоксином 0,00015 сантимиллиграммов числом 10"
+      }
+    ],
+    "correctAnswer": "Возьми: Свечи с дигитоксином 0,00015 сантимиллиграммов числом 10",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b4_q03",
+    "sourceNumber": "3",
+    "blockId": 4,
+    "blockName": "Структура рецепта и требования к оформлению записи",
+    "type": "single_choice",
+    "questionText": "Выберите правильный перевод части рецепта: Extracti Crataegi fluidi 5 ml",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Экстракта Крушины жидкой 5 мл"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Экстракта жидкого боярышника 5 мл"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Жидкого экстракта Боярышника 5 мл"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Жидкого экстракта боярышника 5 мл"
+      }
+    ],
+    "correctAnswer": "Жидкого экстракта боярышника 5 мл",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b4_q04",
+    "sourceNumber": "4",
+    "blockId": 4,
+    "blockName": "Структура рецепта и требования к оформлению записи",
+    "type": "single_choice",
+    "questionText": "Выберите правильный перевод части рецепта: Recipe: Olei Terebinthinae",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Возьми - скипидар"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Возьми: Масло терпентина"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Возьми: Скипидара"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Возьми: Скипидар"
+      }
+    ],
+    "correctAnswer": "Возьми: Скипидара",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b4_q05",
+    "sourceNumber": "5",
+    "blockId": 4,
+    "blockName": "Структура рецепта и требования к оформлению записи",
+    "type": "single_choice",
+    "questionText": "Выберите правильный перевод части рецепта:\nВозьми: Настоя травы термопсиса из 6,0 гр -180 мл\nГрудного эликсира 6 мл",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Recipe: Infusum herbae Termopsidis 6,0 - 180 ml\nElixiris pectoralis 6 ml"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Recipe: Infusi herbae Thermopsidis 6,0 - 180 ml\nelixiris pectoralis 6 ml"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Recipe: Infusi herbae Thermopsidis 6,0 - 180 ml\nElixiris pectoralis 6 ml"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Recipe: Infusi herbae Termopsidis 6,0 - 180 ml\nElixiris pectoralis 6 ml"
+      }
+    ],
+    "correctAnswer": "Recipe: Infusi herbae Thermopsidis 6,0 - 180 ml\nElixiris pectoralis 6 ml",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b4_q06",
+    "sourceNumber": "6",
+    "blockId": 4,
+    "blockName": "Структура рецепта и требования к оформлению записи",
+    "type": "single_choice",
+    "questionText": "Выберите правильный перевод части рецепта: Olei Menthae piperitae guttas III",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Масла перечной мяты 3 капли"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Масло перечной мяты 3 капли"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Перечного масла мяты 3 капли"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Масла перечной Мяты 3 капли"
+      }
+    ],
+    "correctAnswer": "Масла перечной мяты 3 капли",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b4_q07",
+    "sourceNumber": "7",
+    "blockId": 4,
+    "blockName": "Структура рецепта и требования к оформлению записи",
+    "type": "single_choice",
+    "questionText": "Выберите правильный перевод части рецепта: Recipe: Suppositoria «Anaesthesolum» numero 10",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Возьми: Свечи «Анестезолюм» числом 10"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Возьми: Свечи «Анестезол» числом 10"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Возьми: Свечи «Анаестезол» числом 10"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Возьми: Свечек «Анестезол» числом 10"
+      }
+    ],
+    "correctAnswer": "Возьми: Свечи «Анестезол» числом 10",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b4_q08",
+    "sourceNumber": "8",
+    "blockId": 4,
+    "blockName": "Структура рецепта и требования к оформлению записи",
+    "type": "single_choice",
+    "questionText": "Выберите правильный перевод части рецепта: Liquoris Ammonii anisati 1 ml",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Нашатырно-анисовых капель 1 гр"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Нашатырно-анисовую жидкость 1 мл"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Нашатырно-анисовых капель 1 мл"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Нашатырно-анисовой жидкости 1 мл"
+      }
+    ],
+    "correctAnswer": "Нашатырно-анисовых капель 1 мл",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b4_q09",
+    "sourceNumber": "9",
+    "blockId": 4,
+    "blockName": "Структура рецепта и требования к оформлению записи",
+    "type": "single_choice",
+    "questionText": "Выберите правильный перевод части рецепта:\nZinci oxydi 25,0\nTalci puri 50,0\nMisce, fiat pulvis. Da.",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Оксид цинка 25 граммов\nчистый тальк 50 граммов\nСмешай, пусть образуется порошок. Выдай."
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Оксида цинка 25 граммов\nЧистого талька 50 граммов\nСмешайте, пусть образуется порошок. Выдай."
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Оксида цинка 25 граммов\nЧистого талька 50 граммов\nСмешай, пусть образуется порошок. Выдайте."
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Оксида цинка 25 граммов\nЧистого талька 50 граммов\nСмешай, пусть образуется порошок. Выдай."
+      }
+    ],
+    "correctAnswer": "Оксида цинка 25 граммов\nЧистого талька 50 граммов\nСмешай, пусть образуется порошок. Выдай.",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b4_q10",
+    "sourceNumber": "10",
+    "blockId": 4,
+    "blockName": "Структура рецепта и требования к оформлению записи",
+    "type": "single_choice",
+    "questionText": "«Таблетка валерианы» переводится как:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Tabuletta Valeriani"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Tabulettae Valeriana"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Tabuletta Valerianae"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Tabulettae Valerianae"
+      }
+    ],
+    "correctAnswer": "Tabuletta Valerianae",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b4_q11",
+    "sourceNumber": "11",
+    "blockId": 4,
+    "blockName": "Структура рецепта и требования к оформлению записи",
+    "type": "single_choice",
+    "questionText": "Найдите правильный перевод рецепта:\nRecipe: Solutionis Acidi salicylici spirituosae 1% 40 ml\nDa. Signa.",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Возьми: Спиртового раствора салициловой кислоты 1% 40 мл\nВыдай. Обозначь."
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Возьми: Раствор салициловой кислоты 1% 40 мл\nВыдай. Обозначь."
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Возьми: Спиртовый настой салициловой кислоты 1 % 40 мл\nВыдай. Обозначь"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Возьми: Спиртовой настойки салициловой кислоты 1% 40 мл\nВыдай. Обозначь."
+      }
+    ],
+    "correctAnswer": "Возьми: Спиртового раствора салициловой кислоты 1% 40 мл\nВыдай. Обозначь.",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b4_q12",
+    "sourceNumber": "12",
+    "blockId": 4,
+    "blockName": "Структура рецепта и требования к оформлению записи",
+    "type": "single_choice",
+    "questionText": "Правильный перевод рецептурной строки «Возьми: Жидкого экстракта боярышника»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Recipe: Extracti Crataegi fluidi"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Recipe: Extractum Crataegi fluidi"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Recipe: Extractum Crataegus fluidi"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Recipe: Extracti fluidi Crataegi"
+      }
+    ],
+    "correctAnswer": "Recipe: Extracti Crataegi fluidi",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b4_q13",
+    "sourceNumber": "13",
+    "blockId": 4,
+    "blockName": "Структура рецепта и требования к оформлению записи",
+    "type": "single_choice",
+    "questionText": "Правильный перевод рецептурной строки «Возьми: Никотиновой кислоты в таблетках»:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Recipe: Acidi nicotinici in tabulettis"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Recipe: Acidum nicotinici in tabulettis"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Recipe: Acidum nicotinicum in tabulettis"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Recipe: Tabulettae Acidum nicotinicum"
+      }
+    ],
+    "correctAnswer": "Recipe: Acidi nicotinici in tabulettis",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b4_q14",
+    "sourceNumber": "14",
+    "blockId": 4,
+    "blockName": "Структура рецепта и требования к оформлению записи",
+    "type": "single_choice",
+    "questionText": "Recipe: … aethylici 70% 100 ml",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Spiritus"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Spiriti"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Spirito"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Spiritum"
+      }
+    ],
+    "correctAnswer": "Spiritus",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b4_q15",
+    "sourceNumber": "15",
+    "blockId": 4,
+    "blockName": "Структура рецепта и требования к оформлению записи",
+    "type": "single_choice",
+    "questionText": "Продолжите рецептурную строку: «Recipe: Suppositorium cum ______»",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a.",
+        "text": "Ichthyolos 0,2"
+      },
+      {
+        "id": "opt_2",
+        "label": "b.",
+        "text": "Ichthyolis 0,2"
+      },
+      {
+        "id": "opt_3",
+        "label": "c.",
+        "text": "Ichthyoli 0,2"
+      },
+      {
+        "id": "opt_4",
+        "label": "d.",
+        "text": "Ichthyolo 0,2"
+      }
+    ],
+    "correctAnswer": "Ichthyolo 0,2",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b5_q01",
+    "sourceNumber": "1",
+    "blockId": 5,
+    "blockName": "Грамматика",
+    "type": "single_choice",
+    "questionText": "При составлении несогласованного определения на 1 место ставится:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "существительное в именительном падеже"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "существительное в родительном падеже"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "прилагательное"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "глагол"
+      }
+    ],
+    "correctAnswer": "существительное в именительном падеже",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b5_q02",
+    "sourceNumber": "б/н (2)",
+    "blockId": 5,
+    "blockName": "Грамматика",
+    "type": "single_choice",
+    "questionText": "В форме повелительного наклонения стоит глагол:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "dare"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "signa"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "audire"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "vertere"
+      }
+    ],
+    "correctAnswer": "signa",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b5_q03",
+    "sourceNumber": "б/н (3)",
+    "blockId": 5,
+    "blockName": "Грамматика",
+    "type": "single_choice",
+    "questionText": "При составлении согласованного определения на первое место ставится:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "прилагательное"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "существительное"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "глагол"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "ничего не ставится"
+      }
+    ],
+    "correctAnswer": "существительное",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b5_q04",
+    "sourceNumber": "б/н (4)",
+    "blockId": 5,
+    "blockName": "Грамматика",
+    "type": "single_choice",
+    "questionText": "Найдите существительное первого склонения:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "pasta,ae,f"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "emulsum,i,n"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "dosis,is,f"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "fructus,us,m"
+      }
+    ],
+    "correctAnswer": "pasta,ae,f",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b5_q05",
+    "sourceNumber": "б/н (5)",
+    "blockId": 5,
+    "blockName": "Грамматика",
+    "type": "single_choice",
+    "questionText": "Определите существительное второго склонения:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "genu,us,n"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "linimentum,i,n"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "charta,ae,f"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "spiritus,us,m"
+      }
+    ],
+    "correctAnswer": "linimentum,i,n",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b5_q06",
+    "sourceNumber": "б/н (6)",
+    "blockId": 5,
+    "blockName": "Грамматика",
+    "type": "single_choice",
+    "questionText": "Определите существительное третьего склонения:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "aqua,ae,f"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "species,ei,f"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Digitalis,is,f"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "unguentum,i,n"
+      }
+    ],
+    "correctAnswer": "Digitalis,is,f",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b5_q07",
+    "sourceNumber": "б/н (7)",
+    "blockId": 5,
+    "blockName": "Грамматика",
+    "type": "single_choice",
+    "questionText": "Определите существительное четвёртого склонения:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "decubitus,us,m"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "bacca,ae,f"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "facies,ei,f"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "decoctum,i,n"
+      }
+    ],
+    "correctAnswer": "decubitus,us,m",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b5_q08",
+    "sourceNumber": "б/н (8)",
+    "blockId": 5,
+    "blockName": "Грамматика",
+    "type": "single_choice",
+    "questionText": "В форме повелительного наклонения стоит глагол:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "habere"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "sterilisa"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "infundere"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "laborare"
+      }
+    ],
+    "correctAnswer": "sterilisa",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b5_q09",
+    "sourceNumber": "б/н (9)",
+    "blockId": 5,
+    "blockName": "Грамматика",
+    "type": "single_choice",
+    "questionText": "Найдите существительное пятого склонения:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "pulvis,eris,m"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "extractum,i,n"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "solutio,onis,f"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "dies,ei,f"
+      }
+    ],
+    "correctAnswer": "dies,ei,f",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b5_q10",
+    "sourceNumber": "б/н (10)",
+    "blockId": 5,
+    "blockName": "Грамматика",
+    "type": "single_choice",
+    "questionText": "При составлении несогласованного определения какие вопросы мы задаём к существительным:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Чего? Кого?"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Кого? Что?"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Кому? Чему?"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Кем? Чем?"
+      }
+    ],
+    "correctAnswer": "Чего? Кого?",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b5_q11",
+    "sourceNumber": "б/н (11)",
+    "blockId": 5,
+    "blockName": "Грамматика",
+    "type": "single_choice",
+    "questionText": "Определите существительное:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "auscultare"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "recens,ntis"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "intestinum,i,n"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "purus,a,um"
+      }
+    ],
+    "correctAnswer": "intestinum,i,n",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b5_q12",
+    "sourceNumber": "б/н (12)",
+    "blockId": 5,
+    "blockName": "Грамматика",
+    "type": "single_choice",
+    "questionText": "Определите прилагательное первой группы:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "amarus,a,um"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "cranium,i,n"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "misceatur"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "medicinalis,e"
+      }
+    ],
+    "correctAnswer": "amarus,a,um",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b5_q13",
+    "sourceNumber": "б/н (13)",
+    "blockId": 5,
+    "blockName": "Грамматика",
+    "type": "single_choice",
+    "questionText": "Определите прилагательное второй группы:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "nasus,i,m"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "dulcis,e"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "sanus,a,um"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "duodenum,i,n"
+      }
+    ],
+    "correctAnswer": "dulcis,e",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b5_q14",
+    "sourceNumber": "б/н (14)",
+    "blockId": 5,
+    "blockName": "Грамматика",
+    "type": "single_choice",
+    "questionText": "Определите существительное в родительном падеже:",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Analginum"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "Amidopyrini"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "«Festal»"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "Furocemido"
+      }
+    ],
+    "correctAnswer": "Amidopyrini",
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b6_q01",
+    "sourceNumber": "1",
+    "blockId": 6,
+    "blockName": "Фонетика. Правила чтения. Ударение.",
+    "type": "multiple_choice",
+    "questionText": "Буква «c» читается как [ц] в терминах (возможно несколько вариантов правильных ответов)",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "calor"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "lac"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "cervix"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "sceletum"
+      }
+    ],
+    "correctAnswer": [
+      "cervix",
+      "sceletum"
+    ],
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b6_q02",
+    "sourceNumber": "2",
+    "blockId": 6,
+    "blockName": "Фонетика. Правила чтения. Ударение.",
+    "type": "multiple_choice",
+    "questionText": "Буква «c» читается как [к] в терминах (возможно несколько вариантов правильных ответов)",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "decoctum"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "acidum"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "Cuprum"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "acetum"
+      }
+    ],
+    "correctAnswer": [
+      "decoctum",
+      "Cuprum"
+    ],
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b6_q03",
+    "sourceNumber": "3",
+    "blockId": 6,
+    "blockName": "Фонетика. Правила чтения. Ударение.",
+    "type": "multiple_choice",
+    "questionText": "Сочетание «ti» читается как [ти] в терминах",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "palpatio"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "injectio"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "digestio"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "tinctura"
+      }
+    ],
+    "correctAnswer": [
+      "digestio",
+      "tinctura"
+    ],
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b6_q04",
+    "sourceNumber": "4",
+    "blockId": 6,
+    "blockName": "Фонетика. Правила чтения. Ударение.",
+    "type": "multiple_choice",
+    "questionText": "Сочетание «ti» читается как [ци] в терминах (возможно несколько вариантов правильных ответов)",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "mixtio"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "tinctura"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "curatio"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "auscultatio"
+      }
+    ],
+    "correctAnswer": [
+      "curatio",
+      "auscultatio"
+    ],
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b6_q05",
+    "sourceNumber": "5",
+    "blockId": 6,
+    "blockName": "Фонетика. Правила чтения. Ударение.",
+    "type": "matching",
+    "questionText": "Соответствие между буквосочетанием и звуком, который он обозначает",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "1)",
+        "text": "ch — [х]"
+      },
+      {
+        "id": "opt_2",
+        "label": "2)",
+        "text": "th — [т]"
+      },
+      {
+        "id": "opt_3",
+        "label": "3)",
+        "text": "ph — [ф]"
+      },
+      {
+        "id": "opt_4",
+        "label": "4)",
+        "text": "rh — [р]"
+      }
+    ],
+    "matchingPairs": {
+      "left": [
+        {
+          "id": "1",
+          "text": "ch"
+        },
+        {
+          "id": "2",
+          "text": "th"
+        },
+        {
+          "id": "3",
+          "text": "ph"
+        },
+        {
+          "id": "4",
+          "text": "rh"
+        }
+      ],
+      "right": [
+        {
+          "id": "a",
+          "text": "[х]"
+        },
+        {
+          "id": "b",
+          "text": "[т]"
+        },
+        {
+          "id": "c",
+          "text": "[ф]"
+        },
+        {
+          "id": "d",
+          "text": "[р]"
+        },
+        {
+          "id": "e",
+          "text": "[ч]"
+        }
+      ]
+    },
+    "correctAnswer": {
+      "1": "a",
+      "2": "b",
+      "3": "c",
+      "4": "d"
+    },
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b6_q06",
+    "sourceNumber": "6",
+    "blockId": 6,
+    "blockName": "Фонетика. Правила чтения. Ударение.",
+    "type": "multiple_choice",
+    "questionText": "В латинских словах ударение никогда не падает (возможно несколько вариантов правильных ответов)",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "на предпоследний слог"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "на последний слог"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "на третий слог от конца слова"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "на четвертый слог от конца слова"
+      }
+    ],
+    "correctAnswer": [
+      "на последний слог",
+      "на четвертый слог от конца слова"
+    ],
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b6_q07",
+    "sourceNumber": "7",
+    "blockId": 6,
+    "blockName": "Фонетика. Правила чтения. Ударение.",
+    "type": "multiple_choice",
+    "questionText": "Сочетание «ngu» читается как [нгв] в терминах (возможно несколько вариантов правильных ответов)",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "lingua"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "lingula"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "sanguis"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "unguentum"
+      }
+    ],
+    "correctAnswer": [
+      "lingua",
+      "sanguis",
+      "unguentum"
+    ],
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b6_q08",
+    "sourceNumber": "8",
+    "blockId": 6,
+    "blockName": "Фонетика. Правила чтения. Ударение.",
+    "type": "multiple_choice",
+    "questionText": "Сочетание «ngu» читается как [нгу] в терминах (возможно несколько вариантов правильных ответов)",
+    "options": [
+      {
+        "id": "opt_1",
+        "label": "a)",
+        "text": "Frangula"
+      },
+      {
+        "id": "opt_2",
+        "label": "b)",
+        "text": "lingula"
+      },
+      {
+        "id": "opt_3",
+        "label": "c)",
+        "text": "sanguis"
+      },
+      {
+        "id": "opt_4",
+        "label": "d)",
+        "text": "unguentum"
+      }
+    ],
+    "correctAnswer": [
+      "Frangula",
+      "lingula"
+    ],
+    "points": 1,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b6_q09",
+    "sourceNumber": "9 (Стр. 11)",
+    "blockId": 6,
+    "blockName": "Фонетика. Правила чтения. Ударение.",
+    "type": "word_order",
+    "questionText": "Установите правильную последовательность действий по согласованию существительных с прилагательными первой группы:",
+    "options": [
+      {
+        "id": "step_1",
+        "text": "определение склонения имени существительного"
+      },
+      {
+        "id": "step_2",
+        "text": "определение искомой формы термина"
+      },
+      {
+        "id": "step_3",
+        "text": "образование термина в искомой форме"
+      },
+      {
+        "id": "step_4",
+        "text": "составление термина в именительном падеже ед. ч."
+      },
+      {
+        "id": "step_5",
+        "text": "определение рода имени существительного (латинского)"
+      },
+      {
+        "id": "step_6",
+        "text": "определение склонения имени прилагательного"
+      }
+    ],
+    "correctAnswer": [
+      "определение искомой формы термина",
+      "определение рода имени существительного (латинского)",
+      "составление термина в именительном падеже ед. ч.",
+      "определение склонения имени существительного",
+      "определение склонения имени прилагательного",
+      "образование термина в искомой форме"
+    ],
+    "points": 2,
+    "image": null,
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b6_q10",
+    "sourceNumber": "10 (Ребус 1)",
+    "blockId": 6,
+    "blockName": "Фонетика. Правила чтения. Ударение.",
+    "type": "short_answer",
+    "questionText": "В данном ребусе зашифрован анатомический объект. Название на латинском языке (в начальной форме, Nominativus singularis):",
+    "options": [],
+    "correctAnswer": "cavitas",
+    "acceptableAnswers": [
+      "cavitas",
+      "Cavitas",
+      "полость",
+      "Полость"
+    ],
+    "points": 1,
+    "image": "/images/anatomy/rebus_cavitas.jpg",
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  },
+  {
+    "id": "b6_q11",
+    "sourceNumber": "11 (Ребус 2)",
+    "blockId": 6,
+    "blockName": "Фонетика. Правила чтения. Ударение.",
+    "type": "short_answer",
+    "questionText": "В данном ребусе зашифрован анатомический объект. Название на латинском языке (в начальной форме, Nominativus singularis):",
+    "options": [],
+    "correctAnswer": "duodenum",
+    "acceptableAnswers": [
+      "duodenum",
+      "Duodenum",
+      "двенадцатиперстная кишка",
+      "Двенадцатиперстная кишка"
+    ],
+    "points": 1,
+    "image": "/images/anatomy/rebus_duodenum.png",
+    "validationSettings": {
+      "trimWhitespace": true,
+      "caseSensitive": false
+    },
+    "isActive": true
+  }
+]

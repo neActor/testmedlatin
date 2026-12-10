@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-page: #F5F3EF;
+    --bg-card: #FCFBF8;
+    --bg-surface: #EEECE6;
+    --border-subtle: #E4E1DB;
+    --text-primary: #353535;
+    --text-muted: #77746E;
+  }
+
+  body {
+    background-color: #F5F3EF;
+    color: #353535;
+    @apply selection:bg-medic-200 selection:text-medic-900 dark:selection:bg-medic-900 dark:selection:text-medic-100;
+  }
+}
+
+.dark body {
+  background-color: #020617;
+  color: #f8fafc;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply rounded bg-[#D8D4CC] dark:bg-slate-700 hover:bg-[#C8C3BA] dark:hover:bg-slate-600;
+}
